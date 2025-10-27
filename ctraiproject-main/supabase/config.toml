@@ -1,0 +1,10 @@
+project_id = "qouhbejcmdmdcvnoafgg"
+
+[functions.chat-ai]
+verify_jwt = false
+
+[functions.iot-telemetry]
+verify_jwt = false
+
+[functions.rooms-api]
+verify_jwt = false
